@@ -12,4 +12,4 @@
 - **Imágenes Locales**: Gestión de rutas de imágenes desde la carpeta interna `assets/img`.
 
 Acá les dejo el link para que vean el proyecto:
-[Ver el proyecto web](https://sergiomonroyvldivia.github.io/Inmobiliaria)
+(https://sergiomonroyvldivia.github.io/Inmobiliaria)
